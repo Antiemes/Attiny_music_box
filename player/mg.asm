@@ -3,7 +3,7 @@
 
 
 .include "tn45def.inc"	;This is included in "Atmel AVR Studio"
-;.include "avr.inc"
+.include "avr.inc"
 .include "mg.inc"
 
 .def	_0	= r15
